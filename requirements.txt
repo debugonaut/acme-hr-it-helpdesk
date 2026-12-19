@@ -1,0 +1,27 @@
+# Agent framework + LLM
+langgraph==1.3.5
+langchain-core==1.9.5
+langchain-openai==1.8.11
+langchain-mcp-adapters==0.3.2
+langchain-google-genai==4.6.0
+google-genai==3.12.0
+mcp==1.30.0
+openai==3.74.1
+
+# RAG vector database
+chromadb==1.5.9
+
+# Database (MCP server + tickets)
+psycopg[binary]==3.3.10
+
+# Web API + voice interface
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+httpx==0.29.0
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+
+# Tests
+pytest==9.2.0
+pytest-asyncio==1.5.0

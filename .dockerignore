@@ -1,0 +1,13 @@
+.venv
+.git
+.env
+.chroma
+chroma_data
+pgdata
+__pycache__
+*.pyc
+.pytest_cache
+docs/audio
+tests
+.freebuff
+.DS_Store
